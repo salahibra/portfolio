@@ -1,0 +1,116 @@
+{
+    "personal_info": {
+        "name": "Ibrahim Salah",
+        "location": "Calais, Hauts-de-France",
+        "email": "ibrahim.salah.officiel@gmail.com",
+        "github": "github.com/salahibra",
+        "linkedin": "linkedin.com/in/salahibra",
+        "medium": "medium.com/@ibrahim.salah.officiel", 
+        "X": "https://x.com/salah_ibrah"
+    },
+    "education": [
+        {
+            "school": "École d'Ingénieurs du Littoral Côte d'Opale, Calais, France",
+            "degree": "Engineering Cycle in Artificial Intelligence",
+            "period": "Sep 2025 – Present"
+        },
+        {
+            "school": "École Nationale Supérieure d'Arts et Métiers, Casablanca, Maroc",
+            "degree": "Engineering Cycle in Artificial Intelligence and Computer Engineering",
+            "period": "Sep 2021 – Jun 2025"
+        },
+        {
+            "school": "Lycée Saada, Ksar El Kébir, Maroc",
+            "degree": "High School Diploma in Physical Sciences",
+            "mention": "Very Good",
+            "period": "Sep 2020 – Jul 2021"
+        }
+    ],
+    "internships": [
+        {
+            "title": "AI Engineer",
+            "company": "FACOP",
+            "location": "Casablanca",
+            "period": "01/06/2025 – 31/08/2025",
+            "description": "Contributed to the development of an intelligent RAG-based chatbot to query FACOP's product catalog, including designing and implementing pipelines for building a knowledge base and processing natural language questions.",
+            "tools": ["LLM", "LangChain", "LangGraph", "RAG", "LLM quantization", "prompt engineering", "REST API", "Django", "React"]
+        },
+        {
+            "title": "Data Scientist",
+            "company": "UHII",
+            "location": "Casablanca",
+            "period": "01/07/2024 – 01/08/2024",
+            "description": "Collected, cleaned, explored, and visualized data; contributed to an interactive data visualization solution. Trained a classification model and presented charts and cluster analysis.",
+            "tools": ["Python", "NLP", "Pandas", "scikit-learn", "NumPy", "Matplotlib", "NLTK", "Streamlit"]
+        }
+    ],
+    "academic_projects": [
+        {
+            "title": "chatEILCO",
+            "description": "Developed a conversational assistant using a RAG (Retrieval-Augmented Generation) architecture to query institutional documents (PDF, Word, Excel).",
+            "tools": ["REST API", "llama.cpp", "LangGraph", "LLM quantization", "LangChain", "RAG", "prompt engineering", "FastAPI"]
+        },
+        {
+            "title": "PODPAL",
+            "description": "Podcast recommendation application with automatic content chaptering. Used NLP to analyze transcripts and enable natural-language queries for a specific podcast or theme.",
+            "tools": ["Python", "scikit-learn", "pandas", "NumPy", "NLP", "Flask", "LangChain", "ChromaDB", "content recommendation"]
+        },
+        {
+            "title": "Early Anomaly Detection",
+            "description": "Early anomaly detection on industrial time series. Analyzed sensors (voltage, current, temperature) using Python, classical ML, and deep learning (LSTM) to generate reliable alerts and reduce false alarms.",
+            "tools": ["Python", "pandas", "scikit-learn", "LSTM", "time series", "anomaly detection"]
+        },
+        {
+            "title": "Object Instance Segmentation with Deep Learning (YOLOv8)",
+            "description": "Developed an instance segmentation pipeline with YOLOv8, including polygon annotation handling and model fine-tuning via transfer learning.",
+            "tools": ["Python", "PyTorch", "matplotlib", "OpenCV", "NumPy"]
+        },
+        {
+            "title": "Red Wine Classifier",
+            "description": "Developed a classification model (scikit-learn) to predict red wine quality. Built a RESTful API (FastAPI) with data validation (Pydantic) to expose the model. Containerized the app with Docker for reproducible deployment.",
+            "tools": ["Python", "scikit-learn", "FastAPI", "Pydantic", "Docker"]
+        },
+        {
+            "more": "github.com/salahibra?tab=repositories"
+        }
+    ],
+    "skills": {
+        "programming_languages": ["Python", "C", "Java", "Bash", "Javascript", "Typescript", "SQL"],
+        "machine_learning": ["Linear/Logistic Regression", "SVM", "Decision Trees", "Random Forest", "Clustering"],
+        "deep_learning": ["DNN", "CNNs", "RNNs", "LSTM RNNs", "Transformers", "Autoencoders"],
+        "xai": ["Saliency Maps", "Grad-CAM", "Integrated Gradients", "Occlusion", "LIME"],
+        "mlops": ["DVC", "MLflow", "FastAPI", "Evidently AI"],
+        "computer_vision": ["OpenCV", "Pytorch", "TensorFlow", "Data Augmentation", "Transfer Learning", "Object Detection", "Image Segmentation"],
+        "fullstack_development": ["Node.js", "Express", "Django", "Angular", "Spring Boot"],
+        "devops": ["Docker", "Git", "AWS", "Kubernetes", "GCP", "Proxmox", "Firebase"],
+        "operating_systems": ["Linux (Debian, Ubuntu)", "Windows"]
+    },
+    "languages": [
+        {
+            "language": "French",
+            "proficiency": "fluent"
+        },
+        {
+            "language": "English",
+            "proficiency": "fluent"
+        },
+        {
+            "language": "Spanish",
+            "proficiency": "basic"
+        }
+    ],
+    "certificates": [
+        {
+            "title": "AI FUNDAMENTALS",
+            "issuer": "DataCamp"
+        },
+        {
+            "title": "Oracle Certified Professional: Java SE 17 Developer",
+            "issuer": "Oracle"
+        },
+        {
+            "title": "NDG LINUX UNHATCHED",
+            "issuer": "Cisco Networking Academy"
+        }
+    ]
+}
