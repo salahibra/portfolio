@@ -71,6 +71,11 @@
             "tools": ["Python", "scikit-learn", "FastAPI", "Pydantic", "Docker"]
         },
         {
+            "title": "EarthVibes - Travel Discovery Platform",
+            "description": "A modern Angular-based travel platform that helps users explore cities worldwide with real-time data on weather, culture, pollution, bike availability, and music. Features include city comparison, favorites management, user ratings, and a powerful admin dashboard.",
+            "tools": ["Angular", "Node.js", "Firebase", "APIs", "OpenWeatherMap API", "REST API", "full-stack development"]
+        },
+        {
             "more": "github.com/salahibra?tab=repositories"
         }
     ],
