@@ -104,6 +104,107 @@ main {
 	z-index: 10;
 }
 
+.menu-toggle {
+	width: 44px;
+	height: 44px;
+	border-radius: 12px;
+	border: 1px solid var(--border);
+	background: var(--card);
+	color: var(--text);
+	cursor: pointer;
+	display: none;
+	align-items: center;
+	justify-content: center;
+	gap: 5px;
+	box-shadow: var(--shadow);
+}
+
+.menu-toggle span {
+	display: block;
+	width: 20px;
+	height: 2px;
+	background: currentColor;
+	border-radius: 999px;
+}
+
+.sidebar-overlay {
+	position: fixed;
+	inset: 0;
+	background: rgba(15, 23, 42, 0.45);
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.2s ease;
+	z-index: 20;
+}
+
+.sidebar-overlay.show {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+.mobile-sidebar {
+	position: fixed;
+	top: 0;
+	right: 0;
+	width: min(320px, 86vw);
+	height: 100vh;
+	background: var(--card);
+	box-shadow: -20px 0 40px rgba(15, 23, 42, 0.18);
+	transform: translateX(100%);
+	transition: transform 0.25s ease;
+	padding: 20px 18px;
+	gap: 18px;
+	display: flex;
+	flex-direction: column;
+	z-index: 30;
+}
+
+.mobile-sidebar.open {
+	transform: translateX(0);
+}
+
+.mobile-sidebar-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font-weight: 600;
+}
+
+.menu-close {
+	width: 36px;
+	height: 36px;
+	border-radius: 10px;
+	border: 1px solid var(--border);
+	background: var(--card);
+	color: var(--text);
+	cursor: pointer;
+}
+
+.mobile-nav {
+	display: grid;
+	gap: 12px;
+	font-size: 0.95rem;
+}
+
+.mobile-nav a {
+	padding: 8px 6px;
+	border-radius: 8px;
+}
+
+.mobile-nav a:hover {
+	background: rgba(96, 165, 250, 0.12);
+}
+
+.mobile-actions {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+body.menu-open {
+	overflow: hidden;
+}
+
 body.dark .site-header {
 	background: rgba(11, 17, 32, 0.88);
 }
@@ -523,6 +624,20 @@ body.dark .project-more-card {
 }
 
 @media (max-width: 640px) {
+	.site-header {
+		flex-direction: row;
+		justify-content: space-between;
+	}
+
+	.site-nav,
+	.header-actions {
+		display: none;
+	}
+
+	.menu-toggle {
+		display: inline-flex;
+	}
+
 	main {
 		padding: 160px 16px 60px;
 		gap: 56px;
