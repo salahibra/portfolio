@@ -48,11 +48,11 @@
 				<div class="hero-content">
 					<p class="eyebrow">Future AI & Machine Learning Engineer</p>
 					<h1 id="hero-name">Ibrahim Salah</h1>
-					<p class="hero-subtitle" id="hero-title">
-						Building intelligent systems with ML, NLP, and scalable deployment.
-                        Passionate about leveraging AI to solve real-world problems and drive innovation.
-                        Deep learning, computer vision, and full-stack development are my key strengths.
-					</p>
+					<p
+						class="hero-subtitle"
+						id="hero-title"
+						data-text="Building intelligent systems with ML, NLP, and scalable deployment. Passionate about leveraging AI to solve real-world problems and drive innovation. Deep learning, computer vision, and full-stack development are my key strengths."
+					></p>
 					<div class="hero-contacts" id="contact"></div>
 					<div class="hero-socials" id="socials"></div>
 					<div class="hero-actions">
@@ -466,6 +466,21 @@
 					localStorage.setItem("theme", isDark ? "dark" : "light");
 					if (themeIcon) themeIcon.textContent = isDark ? "☀️" : "🌙";
 				});
+			}
+
+			const heroTitle = document.getElementById("hero-title");
+			if (heroTitle) {
+				const fullText = heroTitle.dataset.text || "";
+				let index = 0;
+				const speed = 22;
+				const type = () => {
+					heroTitle.textContent = fullText.slice(0, index);
+					index += 1;
+					if (index <= fullText.length) {
+						setTimeout(type, speed);
+					}
+				};
+				type();
 			}
 
 			const form = document.getElementById("contact-form");
