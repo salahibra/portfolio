@@ -285,21 +285,35 @@ body.dark .cta {
 }
 
 .btn.ghost {
-	background: linear-gradient(135deg, #111827, #1f2937);
+	background: transparent;
 	color: var(--text);
 }
 
-	box-shadow: 0 10px 20px rgba(15, 23, 42, 0.2);
+.btn.ghost:hover {
 	transform: translateY(-1px);
 	box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
 }
 
-	background: linear-gradient(135deg, #e2e8f0, #cbd5f1);
-	color: #0b1120;
+.section {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.section-header {
 	display: flex;
 	flex-direction: column;
 	gap: 6px;
-	background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+}
+
+.project-more-card {
+	background: linear-gradient(135deg, #e2e8f0, #cbd5f1);
+	color: #0b1120;
+}
+
+body.dark .project-more-card {
+	background: linear-gradient(135deg, #1f2937, #0f172a);
+	color: var(--text);
 }
 
 .section-header h2 {
@@ -316,7 +330,6 @@ body.dark .cta {
 	gap: 24px;
 	margin-top: 28px;
 }
-
 
 .card {
 	background: var(--card);
@@ -437,7 +450,6 @@ body.dark .cta {
 	min-height: 32px;
 }
 
-
 .contact-form {
 	margin-top: 24px;
 	display: grid;
@@ -474,7 +486,6 @@ body.dark .cta {
 	font-size: 0.9rem;
 }
 
-
 .site-footer {
 	padding: 32px 24px 50px;
 	text-align: center;
@@ -491,31 +502,72 @@ body.dark .cta {
 		padding: 16px 20px;
 	}
 
+	.header-actions {
+		flex-wrap: wrap;
+		justify-content: center;
+	}
+
+	.brand {
+		justify-content: center;
+		text-align: center;
+	}
+
 	.site-nav {
 		flex-wrap: wrap;
 		justify-content: center;
 	}
 
 	main {
-		padding-top: 160px;
-		background: linear-gradient(135deg, var(--accent), var(--accent-dark));
-		color: #fff;
+		padding-top: 180px;
+	}
+}
 
 @media (max-width: 640px) {
-		box-shadow: 0 10px 20px rgba(37, 99, 235, 0.25);
-		transition: transform 0.2s ease, box-shadow 0.2s ease;
-	.hero-actions {
+	main {
+		padding: 160px 16px 60px;
+		gap: 56px;
+	}
+
+	.site-nav {
+		gap: 12px;
+		font-size: 0.85rem;
+	}
+
+	.header-actions {
+		width: 100%;
+		justify-content: center;
+	}
+
+	.hero-contacts {
 		flex-direction: column;
 		align-items: flex-start;
-		background: linear-gradient(135deg, var(--accent), var(--accent-dark));
-		color: #0b1120;
-	.cta {
-
-	.cta:hover {
-		transform: translateY(-1px);
-		box-shadow: 0 16px 28px rgba(37, 99, 235, 0.35);
+		gap: 8px;
 	}
+
+	.hero-actions {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.hero-actions .btn {
 		width: 100%;
 		text-align: center;
+	}
+
+	.cta {
+		width: 100%;
+		text-align: center;
+	}
+
+	.card-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.timeline-item {
+		grid-template-columns: 16px 1fr;
+	}
+
+	.contact-form {
+		max-width: 100%;
 	}
 }
