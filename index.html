@@ -176,7 +176,7 @@
 				return chip;
 			};
 
-			const createCard = ({ title, subtitle, meta, description, tools }) => {
+			const createCard = ({ title, subtitle, meta, description, tools, website }) => {
 				const card = document.createElement("article");
 				card.className = "card";
 
@@ -195,11 +195,25 @@
 				desc.className = "card-description";
 				desc.textContent = description;
 
+				const link = document.createElement("a");
+				link.className = "card-link";
+				if (website) {
+					link.href = website;
+					link.target = "_blank";
+					link.rel = "noreferrer";
+					link.innerHTML =
+						`<span class="card-link-label">For more information visit: </span>${website}`;
+				}
+
 				const toolWrap = document.createElement("div");
 				toolWrap.className = "chip-row";
 				(tools || []).forEach((tool) => toolWrap.appendChild(createChip(tool)));
 
-				card.append(h3, sub, metaEl, desc, toolWrap);
+				if (website) {
+					card.append(h3, sub, metaEl, desc, link, toolWrap);
+				} else {
+					card.append(h3, sub, metaEl, desc, toolWrap);
+				}
 				return card;
 			};
 
@@ -277,7 +291,8 @@
 								subtitle: "Academic Project",
 								meta: "AI / Machine Learning",
 								description: project.description,
-								tools: project.tools
+								tools: project.tools,
+								website: project.website
 							})
 						);
 					});

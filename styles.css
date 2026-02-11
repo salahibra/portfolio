@@ -347,6 +347,21 @@ body.dark .cta {
 	font-size: 0.92rem;
 }
 
+.card-link {
+	color: #3b82f6;
+	font-size: 0.9rem;
+	font-weight: 500;
+}
+
+.card-link-label {
+	color: var(--muted);
+	font-weight: 400;
+}
+
+.card-link:hover {
+	color: #1d4ed8;
+}
+
 .chip-row {
 	display: flex;
 	flex-wrap: wrap;
