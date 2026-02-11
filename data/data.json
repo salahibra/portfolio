@@ -48,7 +48,7 @@
         {
             "title": "chatEILCO",
             "description": "Developed a conversational assistant using a RAG (Retrieval-Augmented Generation) architecture to query institutional documents (PDF, Word, Excel).",
-            "tools": ["REST API", "llama.cpp", "LangGraph", "LLM quantization", "LangChain", "RAG", "prompt engineering", "FastAPI"]
+            "tools": ["FAISS","REST API", "llama.cpp", "LangGraph", "LLM quantization", "LangChain", "RAG", "prompt engineering", "FastAPI"]
         },
         {
             "title": "PODPAL",
