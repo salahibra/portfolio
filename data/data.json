@@ -98,6 +98,7 @@
         "xai": ["Saliency Maps", "Grad-CAM", "Integrated Gradients", "Occlusion", "LIME"],
         "mlops": ["DVC", "MLflow", "FastAPI", "Evidently AI"],
         "ml_libraries": ["OpenCV", "Pytorch", "TensorFlow",   "Scikit-learn"],
+        "llm_rag": ["LangChain", "LangGraph", "Vector Databases(ChromaDB, FAISS)", "LLM quantization", "llama.cpp", "OpenAI API"],
         "databases": ["MongoDB", "MySQL", "Oracle Database 19c", "PostgreSQL", "chromaDB", "FAISS"],
         "fullstack_development": ["Node.js", "Express", "Django", "Angular", "Spring Boot"],
         "devops": ["Docker", "Git", "AWS", "Kubernetes", "GCP", "Proxmox", "Firebase"],
