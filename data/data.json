@@ -36,6 +36,14 @@
             "tools": ["LLM", "LangChain", "LangGraph", "RAG", "LLM quantization", "prompt engineering", "REST API", "Django", "React"]
         },
         {
+            "title": "AI Engineer", 
+            "company": "CDG", 
+            "location": "Rabat", 
+            "period": "01/06/2024 – 01/09/2024", 
+            "description": "Design and develop artificial intelligence models tailored to business needs. Implement and optimize machine learning and deep learning algorithms. Participate in data processing and preparation for model training. Develop automation and optimization solutions based on AI. Test, evaluate, and improve the performance of deployed models.",
+            "tools": ["Python", "TensorFlow", "PyTorch", "Scikit-learn", "OpenCV", "SQL/NoSQL", "GCP"]
+        },
+        {
             "title": "Data Scientist",
             "company": "UHII",
             "location": "Casablanca",
