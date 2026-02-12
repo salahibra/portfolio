@@ -559,6 +559,11 @@ body.dark .project-more-card {
 	max-width: 640px;
 }
 
+.contact-form button[type="submit"]:hover,
+.contact-form button[type="submit"]:focus-visible {
+	cursor: pointer;
+}
+
 .field {
 	display: grid;
 	gap: 8px;
