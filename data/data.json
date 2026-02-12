@@ -47,7 +47,7 @@
             "title": "Data Scientist",
             "company": "UHII",
             "location": "Casablanca",
-            "period": "01/07/2024 – 01/08/2024",
+            "period": "01/07/2023 – 01/08/2023",
             "description": "Collected, cleaned, explored, and visualized data; contributed to an interactive data visualization solution. Trained a classification model and presented charts and cluster analysis.",
             "tools": ["Python", "NLP", "Pandas", "scikit-learn", "NumPy", "Matplotlib", "NLTK", "Streamlit"]
         }
