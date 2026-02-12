@@ -388,11 +388,31 @@
 
 					const skillsList = document.getElementById("skills-list");
 					const skills = data.skills || {};
+					const skillLabels = {
+						programming_languages: "Programming Languages",
+						machine_learning: "Machine Learning",
+						deep_learning: "Deep Learning",
+						"computer vision": "Computer Vision",
+						xai: "XAI",
+						mlops: "MLOps",
+						ml_libraries: "ML Libraries",
+						fullstack_development: "Full-stack Development",
+						devops: "DevOps",
+						operating_systems: "Operating Systems"
+					};
+					const formatSkillLabel = (value) => {
+						if (skillLabels[value]) return skillLabels[value];
+						return value
+							.replace(/_/g, " ")
+							.split(" ")
+							.map((word) => (word ? word[0].toUpperCase() + word.slice(1) : ""))
+							.join(" ");
+					};
 					Object.entries(skills).forEach(([category, items]) => {
 						const block = document.createElement("div");
 						block.className = "skill-block";
 						const title = document.createElement("h3");
-						title.textContent = category.replace(/_/g, " ");
+						title.textContent = formatSkillLabel(category);
 						const row = document.createElement("div");
 						row.className = "chip-row";
 						items.forEach((item) => row.appendChild(createChip(item)));
