@@ -88,7 +88,7 @@
         },
         {
             "title": "212-ENSAM-Resevation-System",
-            "description": "A reservation system for ENSAM Casablanca, built with Java and Spring Boot. It allows users to post and computers to reserve available time slots for various resources (e.g., rooms, equipment). The system includes user authentication, role-based access control, and an intuitive interface for managing reservations.",
+            "description": "A reservation system for ENSAM Casablanca, built with Java and Spring Boot. It allows users to reserve available time slots for various resources (e.g., rooms, equipment) and generate QR codes. The system includes user authentication, role-based access control, and an intuitive interface for managing reservations.",
             "tools": ["Java", "Spring Boot", "Angular", "MySQL", "JWT Authentication"],
             "website": "https://github.com/salahibra/212-ENSAM-Resevation-System"
         },
