@@ -93,7 +93,7 @@
         "programming_languages": ["Python", "C", "Java", "Bash", "Javascript", "Typescript", "SQL"],
         "machine_learning": ["Linear/Logistic Regression", "SVM", "Decision Trees", "Random Forest", "Clustering"],
         "deep_learning": ["DNN", "CNNs", "RNNs", "LSTM RNNs", "Transformers", "Autoencoders"],
-        "computer vision": ["Image Classification", "Object Detection", "Image Segmentation"],
+        "computer vision": ["Data Augmentation", "Image Classification", "Object Detection", "Image Segmentation", "Transfer Learning"],
         "xai": ["Saliency Maps", "Grad-CAM", "Integrated Gradients", "Occlusion", "LIME"],
         "mlops": ["DVC", "MLflow", "FastAPI", "Evidently AI"],
         "ml_libraries": ["OpenCV", "Pytorch", "TensorFlow",   "Scikit-learn"],
