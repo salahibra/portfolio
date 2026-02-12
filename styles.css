@@ -468,6 +468,12 @@ body.dark .project-more-card {
 	font-weight: 500;
 }
 
+.card-links {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
 .card-link-label {
 	color: var(--muted);
 	font-weight: 400;

@@ -251,7 +251,7 @@
 				return chip;
 			};
 
-			const createCard = ({ title, subtitle, meta, description, tools, website }) => {
+			const createCard = ({ title, subtitle, meta, description, tools, website, poster }) => {
 				const card = document.createElement("article");
 				card.className = "card";
 
@@ -270,22 +270,36 @@
 				desc.className = "card-description";
 				desc.textContent = description;
 
-				const link = document.createElement("a");
-				link.className = "card-link";
+				const linksWrap = document.createElement("div");
+				linksWrap.className = "card-links";
+
 				if (website) {
+					const link = document.createElement("a");
+					link.className = "card-link";
 					link.href = website;
 					link.target = "_blank";
 					link.rel = "noreferrer";
 					link.innerHTML =
 						`<span class="card-link-label">For more information visit: </span>${website}`;
+					linksWrap.appendChild(link);
+				}
+
+				if (poster) {
+					const posterLink = document.createElement("a");
+					posterLink.className = "card-link";
+					posterLink.href = poster;
+					posterLink.target = "_blank";
+					posterLink.rel = "noreferrer";
+					posterLink.textContent = "See the poster";
+					linksWrap.appendChild(posterLink);
 				}
 
 				const toolWrap = document.createElement("div");
 				toolWrap.className = "chip-row";
 				(tools || []).forEach((tool) => toolWrap.appendChild(createChip(tool)));
 
-				if (website) {
-					card.append(h3, sub, metaEl, desc, link, toolWrap);
+				if (website || poster) {
+					card.append(h3, sub, metaEl, desc, linksWrap, toolWrap);
 				} else {
 					card.append(h3, sub, metaEl, desc, toolWrap);
 				}
@@ -367,7 +381,8 @@
 								meta: "AI / Machine Learning",
 								description: project.description,
 								tools: project.tools,
-								website: project.website
+								website: project.website,
+								poster: project.poster
 							})
 						);
 					});

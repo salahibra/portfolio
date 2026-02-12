@@ -28,20 +28,20 @@
     ],
     "internships": [
         {
-            "title": "AI Engineer",
-            "company": "FACOP",
-            "location": "Casablanca",
-            "period": "01/06/2025 – 31/08/2025",
-            "description": "Contributed to the development of an intelligent RAG-based chatbot to query FACOP's product catalog, including designing and implementing pipelines for building a knowledge base and processing natural language questions.",
-            "tools": ["LLM", "LangChain", "LangGraph", "RAG", "LLM quantization", "prompt engineering", "REST API", "Django", "React"]
-        },
-        {
             "title": "AI Engineer", 
             "company": "CDG", 
             "location": "Rabat", 
-            "period": "01/06/2024 – 31/08/2024", 
+            "period": "01/06/2025 – 29/08/2025", 
             "description": "Design and develop artificial intelligence models tailored to business needs. Implement and optimize machine learning and deep learning algorithms. Participate in data processing and preparation for model training. Develop automation and optimization solutions based on AI. Test, evaluate, and improve the performance of deployed models.",
             "tools": ["Python", "TensorFlow", "PyTorch", "Scikit-learn", "OpenCV", "SQL/NoSQL", "GCP"]
+        },
+        {
+            "title": "AI Engineer",
+            "company": "FACOP",
+            "location": "Casablanca",
+            "period": "01/06/2024 – 31/08/2024",
+            "description": "Contributed to the development of an intelligent RAG-based chatbot to query FACOP's product catalog, including designing and implementing pipelines for building a knowledge base and processing natural language questions.",
+            "tools": ["LLM", "LangChain", "LangGraph", "RAG", "LLM quantization", "prompt engineering", "REST API", "Django", "React"]
         },
         {
             "title": "Data Scientist",
@@ -56,7 +56,8 @@
         {
             "title": "chatEILCO",
             "description": "Developed a conversational assistant using a RAG (Retrieval-Augmented Generation) architecture to query institutional documents (PDF, Word, Excel).",
-            "tools": ["FAISS","REST API", "llama.cpp", "LangGraph", "LLM quantization", "LangChain", "RAG", "prompt engineering", "FastAPI"]
+            "tools": ["FAISS","REST API", "llama.cpp", "LangGraph", "LLM quantization", "LangChain", "RAG", "prompt engineering", "FastAPI"],
+            "poster": "data/poster.svg"
         },
         {
             "title": "PODPAL",
