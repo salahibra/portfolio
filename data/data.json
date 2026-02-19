@@ -150,5 +150,17 @@
             "title": "NDG LINUX UNHATCHED",
             "issuer": "Cisco Networking Academy"
         }
+    ],
+    "articles": [
+        {
+            "title": "Limites et stratégies d'optimisation des petits modèles de langage pour des tâches spécialisées",
+            "authors": ["Youssef Bakouch", "Ibrahim Salah", "Taha Tahereddine"],
+            "tutors": ["Esteban Bautista", "Adrien Lemaire", "Gilles Roussel"],
+            "year": "2025–2026",
+            "description": "This research challenges the 'Bigger is Better' paradigm that has dominated AI development since neural scaling laws emerged. We analyze the potential of Small Language Models (SLMs), defined as models with fewer than 13 billion parameters, which represent a viable alternative through optimization techniques such as distillation, supervised fine-tuning, and quantization. While comparative analyses, particularly on the MMLU-Pro benchmark, confirm LLM superiority for complex abstract reasoning, they demonstrate that SLMs match their performance on specialized tasks, offering an optimal compromise between technical efficiency, data privacy, and ecological sustainability.",
+            "category": "Research",
+            "tags": ["SLM", "LLM", "Language Models", "Optimization", "AI", "Quantization", "Distillation"],
+            "pdf": "data/slms_vs_llms.pdf"
+        }
     ]
 }

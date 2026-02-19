@@ -81,6 +81,7 @@
 			<nav class="mobile-nav">
 				<a href="#about">About</a>
 				<a href="#projects">Projects</a>
+				<a href="#articles">Articles</a>
 				<a href="#experiences">Experiences</a>
 				<a href="#education">Education</a>
 				<a href="#skills">Skills</a>
@@ -129,6 +130,14 @@
 					<p>Academic and personal projects in AI, NLP, and computer vision.</p>
 				</div>
 				<div class="card-grid" id="project-list"></div>
+			</section>
+
+			<section class="section" id="articles">
+				<div class="section-header">
+					<h2>Articles</h2>
+					<p>Research articles and publications.</p>
+				</div>
+				<div class="card-grid" id="article-list"></div>
 			</section>
 
 			<section class="section" id="education">
@@ -402,6 +411,54 @@
 						`;
 						projectList.appendChild(card);
 					}
+
+					const articles = data.articles || [];
+					const articleList = document.getElementById("article-list");
+					articles.forEach((article) => {
+						const card = document.createElement("article");
+						card.className = "card";
+
+						const h3 = document.createElement("h3");
+						h3.textContent = article.title;
+
+						const category = document.createElement("p");
+						category.className = "card-subtitle";
+						category.textContent = article.category || "Research Article";
+
+						const year = document.createElement("p");
+						year.className = "card-meta";
+						year.textContent = article.year;
+
+						const description = document.createElement("p");
+						description.className = "card-description";
+						description.textContent = article.description;
+
+						const authorsSection = document.createElement("p");
+						authorsSection.className = "card-meta";
+						authorsSection.innerHTML = `<strong>Authors:</strong> ${article.authors.join(", ")}`;
+
+						const tutorsSection = document.createElement("p");
+						tutorsSection.className = "card-meta";
+						tutorsSection.innerHTML = `<strong>Supervisors:</strong> ${article.tutors.join(", ")}`;
+
+						const linksWrap = document.createElement("div");
+						linksWrap.className = "card-links";
+
+						const pdfLink = document.createElement("a");
+						pdfLink.className = "card-link";
+						pdfLink.href = article.pdf;
+						pdfLink.target = "_blank";
+						pdfLink.rel = "noreferrer";
+						pdfLink.textContent = "📄 View Article (PDF)";
+						linksWrap.appendChild(pdfLink);
+
+						const toolWrap = document.createElement("div");
+						toolWrap.className = "chip-row";
+						(article.tags || []).forEach((tag) => toolWrap.appendChild(createChip(tag)));
+
+						card.append(h3, category, year, authorsSection, tutorsSection, description, linksWrap, toolWrap);
+						articleList.appendChild(card);
+					});
 
 					const educationList = document.getElementById("education-list");
 					(data.education || []).forEach((edu) => {
