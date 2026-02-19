@@ -28,28 +28,28 @@
     ],
     "internships": [
         {
-            "title": "AI Engineer", 
-            "company": "CDG", 
-            "location": "Rabat", 
-            "period": "01/06/2025 – 29/08/2025", 
-            "description": "Design and develop artificial intelligence models tailored to business needs. Implement and optimize machine learning and deep learning algorithms. Participate in data processing and preparation for model training. Develop automation and optimization solutions based on AI. Test, evaluate, and improve the performance of deployed models.",
-            "tools": ["Python", "TensorFlow", "PyTorch", "Scikit-learn", "OpenCV", "SQL/NoSQL", "GCP"]
-        },
-        {
             "title": "AI Engineer",
             "company": "FACOP",
             "location": "Casablanca",
-            "period": "01/06/2024 – 31/08/2024",
+            "period": "01/06/2025 – 31/08/2025",
             "description": "Contributed to the development of an intelligent RAG-based chatbot to query FACOP's product catalog, including designing and implementing pipelines for building a knowledge base and processing natural language questions.",
             "tools": ["LLM", "LangChain", "LangGraph", "RAG", "LLM quantization", "prompt engineering", "REST API", "Django", "React"]
         },
         {
             "title": "Data Scientist",
-            "company": "UHII",
+            "company": "lydec",
             "location": "Casablanca",
-            "period": "01/07/2023 – 01/08/2023",
+            "period": "01/07/2024 – 01/08/2024",
             "description": "Collected, cleaned, explored, and visualized data; contributed to an interactive data visualization solution. Trained a classification model and presented charts and cluster analysis.",
             "tools": ["Python", "NLP", "Pandas", "scikit-learn", "NumPy", "Matplotlib", "NLTK", "Streamlit"]
+        },
+        {
+            "title": "Operations Research Intern",
+            "company": "Groupe GAUSS",
+            "location": "Casablanca",
+            "period": "01/07/2023 – 01/08/2023",
+            "description": "A project focused on solving the Traveling Salesman Problem (TSP) in the context of school transportation. The approach used the Nearest Neighbour algorithm to find an optimal route. The objective was to minimize total distance traveled while ensuring optimal efficiency and safety. Results demonstrate the effectiveness of this method for solving TSP in this specific context.",
+            "tools": ["Python", "Nearest Neighbour Algorithm", "TSP", "Optimization", "Graph Theory"]
         }
     ],
     "academic_projects": [
@@ -57,13 +57,26 @@
             "title": "chatEILCO",
             "description": "Developed a conversational assistant using a RAG (Retrieval-Augmented Generation) architecture to query institutional documents (PDF, Word, Excel).",
             "tools": ["FAISS","REST API", "llama.cpp", "LangGraph", "LLM quantization", "LangChain", "RAG", "prompt engineering", "FastAPI"],
-            "poster": "data/poster.svg"
+            "poster": "data/poster.svg",
+            "website": "https://github.com/salahibra/chat_eilco"
+        },
+        {
+            "title": "FLOWSHOP",
+            "description": "Implemention of algorithms to solve the flowshop instances enregistered in text files. The algorithms implemented are: Climber First, Climber Best. Implemention of mutli-objective algorithms that optimize the makespan and the total tardiness. The algorithms implemented are: online filtering, offline filtering combined with the climber best algorithm.",
+            "tools": ["Python", "Flowshop", "Scheduling", "Optimization", "Complexity"],
+            "website": "https://github.com/salahibra/Flowshop"
         },
         {
             "title": "PODPAL",
             "description": "Podcast recommendation application with automatic content chaptering. Used NLP to analyze transcripts and enable natural-language queries for a specific podcast or theme.",
             "tools": ["Python", "scikit-learn", "pandas", "NumPy", "NLP", "Flask", "LangChain", "ChromaDB", "content recommendation"],
             "website": "https://github.com/salahibra/podpal"
+        },
+        {
+            "title": "Modélisation et Implémentation des automates",
+            "description": "Implémentation des algorithmes des automates avec POO en python par exemple : vérifier si un automate est complet, deterministe, le rendre complet ou deterministe et de le minimiser.",
+            "tools": ["Python", "POO", "Automates", "Théorie des langages"],
+            "website": "https://github.com/salahibra/Automata-Project"
         },
         {
             "title": "Early Anomaly Detection",
