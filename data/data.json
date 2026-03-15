@@ -28,6 +28,13 @@
     ],
     "internships": [
         {
+            "title": "Research Intern",
+            "company": "LISIC",
+            "location": "Calais",
+            "period": "16/03/2026 – 16/10/2026",
+            "description": "Analyse et compréhension d'articles scientifiques sur le LLM code2vec et la technique TCAV, utilisation de TCAV pour expliquer les concepts réellement appris par code2vec."
+        },
+        {
             "title": "AI Engineer",
             "company": "FACOP",
             "location": "Casablanca",
@@ -42,14 +49,6 @@
             "period": "01/07/2024 – 01/08/2024",
             "description": "Collected, cleaned, explored, and visualized data; contributed to an interactive data visualization solution. Trained a classification model and presented charts and cluster analysis.",
             "tools": ["Python", "NLP", "Pandas", "scikit-learn", "NumPy", "Matplotlib", "NLTK", "Streamlit"]
-        },
-        {
-            "title": "Operations Research Intern",
-            "company": "Groupe GAUSS",
-            "location": "Casablanca",
-            "period": "01/07/2023 – 01/08/2023",
-            "description": "A project focused on solving the Traveling Salesman Problem (TSP) in the context of school transportation. The approach used the Nearest Neighbour algorithm to find an optimal route. The objective was to minimize total distance traveled while ensuring optimal efficiency and safety. Results demonstrate the effectiveness of this method for solving TSP in this specific context.",
-            "tools": ["Python", "Nearest Neighbour Algorithm", "TSP", "Optimization", "Graph Theory"]
         }
     ],
     "academic_projects": [
