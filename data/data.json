@@ -105,6 +105,7 @@
     ],
     "skills": {
         "programming_languages": ["Python", "C", "Java", "Bash", "Javascript", "Typescript", "SQL"],
+        "Agentic AI": ["MCP", "LangGraph", "LangChain", "OpenAI Responses API", "OpenAI Agents SDK", "OCI Entreprise AI", "Oracle AI Database"],
         "machine_learning": ["Linear/Logistic Regression", "SVM", "Decision Trees", "Random Forest", "Clustering"],
         "deep_learning": ["DNN", "CNNs", "RNNs", "LSTM RNNs", "Transformers", "Autoencoders"],
         "computer vision": ["Data Augmentation", "Image Classification", "Object Detection", "Image Segmentation", "Transfer Learning"],
@@ -115,6 +116,7 @@
         "databases": ["MongoDB", "MySQL", "Oracle Database 19c", "PostgreSQL", "chromaDB", "FAISS"],
         "fullstack_development": ["Node.js", "Express", "Django", "Angular", "Spring Boot"],
         "devops": ["Docker", "Git", "AWS", "Kubernetes", "GCP", "Proxmox", "Firebase"],
+        "Methodologies": ["Agile", "Scrum"],
         "operating_systems": ["Linux (Debian, Ubuntu)", "Windows"]
     },
     "languages": [
