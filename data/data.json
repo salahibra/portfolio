@@ -28,22 +28,22 @@
     ],
     "internships": [
         {
-            "title": "Research Intern",
+            "title": "AI engineer",
             "company": "LISIC",
             "location": "Calais",
-            "period": "16/03/2026 – 16/10/2026",
+            "period": "16/03/2026 – 16/10/2026"
         },
         {
             "title": "AI Engineer",
             "company": "FACOP",
             "location": "Casablanca",
-            "period": "01/05/2025 – 31/08/2025",
+            "period": "01/05/2025 – 31/08/2025"
         },
         {
             "title": "Data Scientist",
             "company": "UHII",
             "location": "Casablanca",
-            "period": "01/07/2024 – 31/08/2024",
+            "period": "01/07/2024 – 31/08/2024"
         }
     ],
     "academic_projects": [

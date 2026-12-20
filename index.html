@@ -275,9 +275,14 @@
 				metaEl.className = "card-meta";
 				metaEl.textContent = meta;
 
-				const desc = document.createElement("p");
-				desc.className = "card-description";
-				desc.textContent = description;
+				const parts = [h3, sub, metaEl];
+
+				if (description) {
+					const desc = document.createElement("p");
+					desc.className = "card-description";
+					desc.textContent = description;
+					parts.push(desc);
+				}
 
 				const linksWrap = document.createElement("div");
 				linksWrap.className = "card-links";
@@ -303,15 +308,18 @@
 					linksWrap.appendChild(posterLink);
 				}
 
-				const toolWrap = document.createElement("div");
-				toolWrap.className = "chip-row";
-				(tools || []).forEach((tool) => toolWrap.appendChild(createChip(tool)));
-
 				if (website || poster) {
-					card.append(h3, sub, metaEl, desc, linksWrap, toolWrap);
-				} else {
-					card.append(h3, sub, metaEl, desc, toolWrap);
+					parts.push(linksWrap);
 				}
+
+				if (tools && tools.length) {
+					const toolWrap = document.createElement("div");
+					toolWrap.className = "chip-row";
+					tools.forEach((tool) => toolWrap.appendChild(createChip(tool)));
+					parts.push(toolWrap);
+				}
+
+				card.append(...parts);
 				return card;
 			};
 
@@ -371,9 +379,7 @@
 							createCard({
 								title: exp.title,
 								subtitle: `${exp.company} · ${exp.location}`,
-								meta: exp.period,
-								description: exp.description,
-								tools: exp.tools
+								meta: exp.period
 							})
 						);
 					});
